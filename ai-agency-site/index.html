@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>AI Agency — Home</title>
+</head>
+<body>
+  
+<header>
+  <div class="nav-container" aria-label="Hoofdnavigatie">
+    <!-- Logo links -->
+    <a href="index.html#home" class="brand">
+      <img src="img/Symtage.png" alt="Symtage logo" class="logo">
+    </a>
+
+    <!-- Menu midden -->
+    <nav class="menu-center">
+      <ul id="main-menu" role="menubar">
+        <li role="none"><a role="menuitem" href="index.html#home">Home</a></li>
+        <li role="none"><a role="menuitem" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-buttons">
+      <!--<a class="btn outline" href="login.html">Inloggen</a>-->
+      <a class="btn primary" href="contact.html#demo">Gratis demo aanvragen</a>
+    </div>
+  </div>
+</header>
+
+<main id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1 class="title">Ondersteun je klantenservice met onze
+        <span style="color:#2143ff">AI Telefoonassistenten.</span>
+      </h1>
+      <p class="lead">Wij helpen bedrijven met 24/7 AI-klantenservice: de telefoon opnemen, klantvragen beantwoorden en afspraken inplannen. Inclusief WhatsApp-chatbot die naadloos samenwerkt.</p>
+      <div class="actions">
+        
+      </div>
+
+      <!-- ▼ NIEUW: vervangt oude .hero-features -->
+      <div class="feature-cards">
+        <!-- Kaart 1 -->
+        <div class="fc-card">
+          <h3 class="fc-title">
+            <img src="img/eu.jpg" alt="EU logo" class="fc-icon">
+            Volledig AVG compliant
+          </h3>
+          <p class="fc-text">Onze AI telefoonassistent is volledig AVG-compliant en voorbereid op nieuwe EU-regels.</p>
+        </div>
+
+        <!-- Kaart 2 -->
+        <div class="fc-card">
+  <div class="fc-header-row">
+    <span class="fc-lang">NL&nbsp;GB</span>
+
+    <button 
+      class="fc-play"
+      id="voicePlayBtn"
+      type="button"
+      aria-label="Speel voorbeeld af">
+      ▶
+    </button>
+  </div>
+
+  <!-- AUDIO VOORBEELD -->
+  <audio id="voiceSample">
+    <source src="audio/sasas" type="audio/mpeg">
+  </audio>
+
+  <h3 class="fc-title">De meest natuurlijke Nederlandse stemmen</h3>
+  <p class="fc-text">
+    Door uitgebreid ervaring hebben wij de meest natuurlijk klinkende Nederlandse stemmen ontwikkeld. Meertaligheid mogelijk.
+  </p>
+</div>
+
+        <a class="btn primary" href="contact.html#demo">Gratis demo aanvragen</a>
+      </div>
+      <!-- ▲ EINDE nieuwe kaarten -->
+    </div>
+
+    <div class="phone-wrapper">
+  <img src="img/hand-phone.png" class="grote-afbeelding" alt="afbeelding">
+
+  <div class="phone-screen">
+    <div id="dialer-scale">
+
+      <div class="dialer">
+        
+        <div class="dialer-info">
+          <div class="info-title">Benieuwd hoe dit werkt?</div>
+          <div class="info-subtitle">Bel dit nummer en ervaar het.</div>
+        </div>
+        <div class="dialer-display" id="dialerDisplay">+31 97010288965</div>
+
+        <div class="dialer-keypad">
+          <button class="dialer-key" data-value="1"><span class="digit">1</span><span class="letters">&nbsp;</span></button>
+          <button class="dialer-key" data-value="2"><span class="digit">2</span><span class="letters">ABC</span></button>
+          <button class="dialer-key" data-value="3"><span class="digit">3</span><span class="letters">DEF</span></button>
+
+          <button class="dialer-key" data-value="4"><span class="digit">4</span><span class="letters">GHI</span></button>
+          <button class="dialer-key" data-value="5"><span class="digit">5</span><span class="letters">JKL</span></button>
+          <button class="dialer-key" data-value="6"><span class="digit">6</span><span class="letters">MNO</span></button>
+
+          <button class="dialer-key" data-value="7"><span class="digit">7</span><span class="letters">PQRS</span></button>
+          <button class="dialer-key" data-value="8"><span class="digit">8</span><span class="letters">TUV</span></button>
+          <button class="dialer-key" data-value="9"><span class="digit">9</span><span class="letters">WXYZ</span></button>
+
+          <button class="dialer-key" data-value="*"><span class="digit">*</span><span class="letters">&nbsp;</span></button>
+          <button class="dialer-key" data-value="0"><span class="digit">0</span><span class="letters">+</span></button>
+          <button class="dialer-key" data-value="#"><span class="digit">#</span><span class="letters">&nbsp;</span></button>
+        </div>
+
+        <!-- NIEUWE KNOPPEN, PERFECTE POSITIES -->
+        <div class="dialer-bottom">
+
+          <button class="dialer-call" id="callBtn">
+            <img src="img/phone-icon.png" alt="call">
+          </button>
+
+          <button class="dialer-backspace" id="deleteBtn">
+            <img src="img/delete.png" alt="delete">
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+  </div>
+</main>
+  
+
+<section class="assist-landing">
+  <div class="container">
+    <h2 class="assist-hero">Een AI-telefoon assistent<br>op maat voor jouw bedrijf</h2>
+    <p class="assist-lead">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer varius sapien ac bibendum suscipit.
+      Maecenas posuere, elit non commodo facilisis, neque risus viverra arcu.
+    </p>
+
+    <div class="assist-grid">
+      <!-- Blok 1 -->
+      <div class="assist-item">
+        <div class="assist-media">
+          <span class="assist-step">01</span>
+          <img src="img/women.avif" alt="Voorbeeldafbeelding 1">
+        </div>
+        <h3>Maak je virtuele AI-telefoon assistent</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed posuere purus id luctus dapibus.</p>
+        <ul class="assist-list">
+          <li>Voeg veelgestelde vragen en instructies toe</li>
+          <li>Test direct met een testgesprek</li>
+        </ul>
+      </div>
+
+      <!-- Blok 2 -->
+      <div class="assist-item">
+        <div class="assist-media">
+          <span class="assist-step">02</span>
+          <img src="img/tweedefoto.jpg" alt="Voorbeeldafbeelding 2">
+        </div>
+        <h3>Koppel gemakkelijk je zakelijke telefoonnummer</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec facilisis nibh vel sollicitudin rhoncus.</p>
+        <ul class="assist-list">
+          <li>Stel doorschakelroutes en openingstijden in</li>
+          <li>Verbind bellers door naar de juiste collega</li>
+        </ul>
+      </div>
+
+      <!-- Blok 3 -->
+      <div class="assist-item">
+        <div class="assist-media">
+          <span class="assist-step">03</span>
+          <img src="img/derdefoto.avif" alt="Voorbeeldafbeelding 3">
+        </div>
+        <h3>Altijd overzicht en inzicht</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras luctus magna elit mattis ligula.</p>
+        <ul class="assist-list">
+          <li>Contactverzoeken via mail of dashboard</li>
+          <li>Bewaar transcripties voor follow-ups</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="assist-cta">
+      <a class="btn primary" href="contact.html#demo">Probeer het nu gratis</a>
+      
+    </div>
+
+  </div>
+</section>
+
+<section class="logos-v2">
+  <h2>Al gebruikt met onder andere:</h2>
+
+  <div class="slider">
+    <div class="slide-track">
+      <div class="slide">Dynamics 365</div>
+      <div class="slide">HubSpot</div>
+      <div class="slide">Pipedrive</div>
+      <div class="slide">Salesforce</div>
+      <div class="slide">Zoho</div>
+
+      <!-- Duplicate for seamless infinite effect -->
+      <div class="slide">Dynamics 365</div>
+      <div class="slide">HubSpot</div>
+      <div class="slide">Pipedrive</div>
+      <div class="slide">Salesforce</div>
+      <div class="slide">Zoho</div>
+    </div>
+  </div>
+</section>
+
+<!-- ▼ NIEUWE HERO-SECTIE: direct ONDER de logos-container ▼ -->
+<section class="lh-section">
+  <div class="container lh-hero">
+    <!-- Linkerkant: langere foto met chat-bubbels -->
+    <div class="lh-photo">
+      <img src="img/women.avif" alt="Vervang door jouw foto">
+      <div class="lh-chip"><span class="dot"></span><span>Inkomende oproep: 19:27</span></div>
+      <div class="lh-overlay">
+        <div class="lh-bubble">
+          Hoi, met Emma. Kan ik een tafel reserveren voor vier personen aanstaande vrijdag om 19:00?
+          <div class="lh-bubble-cta">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5Z" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="lh-reply">
+          <div class="lh-reply-inner">
+            <div class="phone">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M6.6 10.8c1.5 2.9 3.7 5.1 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.3 1 .3 2.1.5 3.2.5.7 0 1.2.5 1.2 1.2v3.4c0 .7-.5 1.2-1.2 1.2C9.8 21.4 2.6 14.2 2.6 4.6c0-.7.5-1.2 1.2-1.2H7c.7 0 1.2.5 1.2 1.2 0 1.1.2 2.2.5 3.2.1.4 0 .9-.3 1.2L6.6 10.8z" fill="#fff"/>
+              </svg>
+            </div>
+            <div><strong>Goed nieuws,</strong> we hebben nog een plekje om 19:00. Mag ik de reservering op je naam zetten?</div>
+          </div>
+          <div class="meta"><span>Tijd bespaard:</span><span>•</span><span>53 min</span><span>•</span><span>9 boekingen</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rechterkant: tekst en bullets -->
+    <div>
+      <h2 class="lh-title">Met AI-klantenservice ben je <span style="color:#2143ff">24/7 bereikbaar.</span></h2>
+
+      <div class="lh-feature">
+        <div class="lh-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z" fill="currentColor"/></svg>
+        </div>
+        <div>
+          <h3>Lorem ipsum dolor sit amet</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit.</p>
+        </div>
+      </div>
+
+      <div class="lh-feature">
+        <div class="lh-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M18.5 6.5a6 6 0 1 0 0 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 10h9M5 14h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h3>Nulla vitae elit libero</h3>
+          <p>Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Cras mattis consectetur purus sit amet fermentum.</p>
+        </div>
+      </div>
+
+      <div class="lh-feature">
+        <div class="lh-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 3v6m8-6v6M5 9h14v2a6 6 0 1 1-12 0V9z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <h3>Aenean eu leo quam</h3>
+          <p>Donec sed odio dui. Vestibulum id ligula porta felis euismod semper. Fusce dapibus, tellus ac cursus commodo.</p>
+        </div>
+      </div>
+
+      <a class="btn primary" href="contact.html#demo">Probeer het nu gratis</a>
+    </div>
+  </div>
+</section>
+<!-- ▲ EINDE nieuwe hero-sectie ▲ -->
+
+<!-- ========== TA-SECTIE: Telefoon Assistent + CTA (gescoped, geen conflicts) ========== -->
+<section class="ta-section">
+  <div class="container ta-hero">
+    <!-- Tekstkolom -->
+    <div>
+      <h2 class="ta-title">Breid je nieuwe telefoon assistent <span class="accent">gemakkelijk uit</span></h2>
+      <p class="lead">Breid je telefoonassistent uit met een slimme, volledig on-brand chatwidget. Geef klanten direct antwoord via web, WhatsApp of SMS, toon slimme snelkoppelingen naar belangrijke pagina’s en laat je eigen AI-assistent mee chatten.</p>
+
+      <div class="ta-features">
+        <!-- Chat Feature -->
+        <article class="ta-feat">
+          <div class="ta-icon">
+            <img src="img/chat.png" alt="Chat icoon" width="30" height="30" loading="lazy">
+          </div>
+          <div>
+            <h3>24/7 slimme chatbot, overal bereikbaar</h3>
+            <p>Breid je telefoonassistent uit met een slimme, volledig on-brand chatwidget. Ultrices malesuada pharetra elit sed vitae.</p>
+          </div>
+        </article>
+
+        <!-- WhatsApp Feature -->
+        <article class="ta-feat ta-green">
+          <div class="ta-icon">
+            <img src="img/whatsapp.png" alt="WhatsApp icoon" width="30" height="30" loading="lazy">
+          </div>
+          <div>
+            <h3>Laat je assistent WhatsApp &amp; SMS berichten versturen</h3>
+            <p>Koppel je AI-assistent aan je WhatsApp-nummer om automatisch bevestigingen en follow-ups te versturen of klanten actief te begeleiden.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Foto -->
+    <div class="ta-photo-wrap">
+      <img class="ta-photo" src="img/phone women.jpg" alt="Jouw foto" loading="lazy" width="520" height="580">
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="ta-cta">
+  <div class="container ta-cta-inner">
+    <h2>Klaar om te starten?</h2>
+    <p>Begin vandaag nog met je AI-receptionist. Bouw zelf in minuten of laat ons team het voor je regelen.</p>
+    <div class="buttons">
+      <a class="btn primary" href="contact.html#demo">Probeer het nu gratis</a>
+      
+    </div>
+    <div class="note small">Start zonder creditcard en ontdek eerst zelf hoe ons platform jouw bereikbaarheid versterkt.</div>
+  </div>
+</section>
+<!-- ========== EINDE TA-SECTIE ========== -->
+
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <h2>Veelgestelde vragen</h2>
+      <p class="faq-intro">
+        Dit zijn de meest gestelde vragen over onze AI-receptionisten.<br>
+        Andere vragen? <a href="#contact">Neem contact met ons op!</a>
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Hoe snel kunnen we live?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Binnen 24 uur kan jullie AI-receptionist volledig operationeel zijn,
+          inclusief een persoonlijke intake en testfase.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Wat gebeurt er met ons huidige telefoonnummer?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Jullie houden gewoon jullie bestaande nummer.
+          Wij zetten een doorschakeling of SIP-koppeling op zodat alles
+          naadloos werkt.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Hoe zit het met AVG en privacy?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Alle gesprekken worden verwerkt binnen Europese datacenters
+          en voldoen volledig aan de AVG-richtlijnen.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Kan de AI doorschakelen naar een mens?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Absoluut — de AI kan gesprekken direct of na selectie doorverbinden
+          naar een medewerker of voicemail.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer-status">
+  <div class="footer-content">
+    <div class="footer-left">
+      <strong>Bedrijf</strong>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-center">
+      <a href="mailto:contact@symtage.nl">contact@symtage.nl</a>
+    </div>
+
+    <div class="footer-right">
+      <strong>Kanalen</strong>
+      <span>Telefonie</span>
+      <span>WhatsApp</span>
+      <span>Web</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+<script src="script.js"></script>
+</html>
+
+

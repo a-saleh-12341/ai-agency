@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <title>AI Agency — Contact</title>
+</head>
+<body>
+<header>
+  <div class="nav-container" aria-label="Hoofdnavigatie">
+    <!-- Logo links -->
+    <a href="index.html#home" class="brand">
+      <img src="img/Symtage.png" alt="Symtage logo" class="logo">
+    </a>
+
+    <!-- Menu midden -->
+    <nav class="menu-center">
+      <ul id="main-menu" role="menubar">
+        <li role="none"><a role="menuitem" href="index.html#home">Home</a></li>
+        <li role="none"><a role="menuitem" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Knoppen rechts -->
+    <div class="nav-buttons">
+      <!--<a class="btn outline" href="login.html">Inloggen</a>-->
+      <a class="btn primary" href="contact.html#contact">Gratis demo aanvragen</a>
+    </div>
+  </div>
+</header>
+
+<!-- NIEUWE CONTACTSECTIE -->
+<main id="contact" class="contact-container">
+  <section class="contact-info">
+    <p class="contact-subtitle">Contactformulier</p>
+    <h1 class="contact-title">Gemakkelijk contact opnemen</h1>
+    <p class="contact-description">
+      Of je nu nieuwsgierig bent naar onze AI-receptionisten, hulp nodig hebt,
+      of gewoon gedag wilt zeggen, we zijn er voor je. Stuur ons een bericht via het formulier
+      of neem direct contact met ons op via onderstaande opties.
+    </p>
+
+    <div class="contact-email">
+      <h3>E-mail</h3>
+      <a href="mailto:contact@symtage.nl" class="email-link">contact@symtage.nl</a>
+    </div>
+  </section>
+
+  <section class="contact-form card-like">
+    <form onsubmit="event.preventDefault(); alert('Bedankt! We nemen contact op.');">
+      <label for="naam">Naam</label>
+      <input type="text" id="naam" name="naam" placeholder="" required>
+
+      <label for="email">E-mailadres</label>
+      <input type="email" id="email" name="email" placeholder="" required>
+
+      <label for="telefoon">Telefoonnummer</label>
+      <input type="tel" id="telefoon" name="telefoon" placeholder="+31612345678">
+
+      <label for="bericht">Bericht</label>
+      <textarea id="bericht" name="bericht" rows="6" placeholder=""></textarea>
+
+      <button type="submit" class="contact-button">Verstuur bericht</button>
+    </form>
+  </section>
+</main>
+<!-- EINDE NIEUWE CONTACTSECTIE -->
+
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <h2>Veelgestelde vragen</h2>
+      <p class="faq-intro">
+        Dit zijn de meest gestelde vragen over onze AI-receptionisten.<br>
+        Andere vragen? <a href="#contact">Neem contact met ons op!</a>
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Hoe snel kunnen we live?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Binnen 24 uur kan jullie AI-receptionist volledig operationeel zijn,
+          inclusief een persoonlijke intake en testfase.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Wat gebeurt er met ons huidige telefoonnummer?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Jullie houden gewoon jullie bestaande nummer.
+          Wij zetten een doorschakeling of SIP-koppeling op zodat alles
+          naadloos werkt.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Hoe zit het met AVG en privacy?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Alle gesprekken worden verwerkt binnen Europese datacenters
+          en voldoen volledig aan de AVG-richtlijnen.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <strong>Kan de AI doorschakelen naar een mens?</strong>
+          <span class="plus">+</span>
+        </div>
+        <div class="faq-a">
+          Absoluut — de AI kan gesprekken direct of na selectie doorverbinden
+          naar een medewerker of voicemail.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-status">
+  <div class="footer-content">
+    <div class="footer-left">
+      <strong>Bedrijf</strong>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-center">
+      <a href="mailto:contact@symtage.nl">contact@symtage.nl</a>
+    </div>
+
+    <div class="footer-right">
+      <strong>Kanalen</strong>
+      <span>Telefonie</span>
+      <span>WhatsApp</span>
+      <span>Web</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

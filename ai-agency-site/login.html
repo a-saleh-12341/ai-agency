@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inloggen</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text:#0f172a;
+      --muted:#64748b;
+      --border:#e2e8f0;
+      --input:#f8fafc;
+      --blue:#1e66ff;
+      --radius:24px;
+      --container:1200px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .wrap {
+      display: grid;
+      grid-template-columns: 450px 1fr;
+      align-items: center;
+      gap: 60px;
+      max-width: var(--container);
+      width: 100%;
+    }
+
+    /* Logo */
+    .header {
+      display: flex;
+      justify-content: flex-start; /* logo links houden */
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      margin-top: -20px; /* optioneel: iets hoger */
+    }
+    .header img {
+      height: 200px;     /* 🔥 maak logo groot */
+      width: auto;       /* behoud verhoudingen */
+    }
+    .header .brand {
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    /* Formuliergedeelte */
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin: 0 0 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 22px;
+      font-size: 15px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    .field { margin-bottom: 14px; }
+    .control { position: relative; }
+    .control input {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px 0 44px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--input);
+      font-size: 14px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .control input:focus {
+      outline: none;
+      border-color: #9dc0ff;
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(30,102,255,.12);
+    }
+    .icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: .65;
+    }
+
+    /* Checkbox + link onder elkaar */
+    .row{
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 13.5px;
+      margin: 10px 2px 20px;
+    }
+    .row label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 400;
+    }
+    .row input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--blue);
+    }
+    .row .link {
+      margin-left:  4px; /* mooi uitgelijnd met tekst */
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .row .link:hover { text-decoration: underline; }
+
+    .btn {
+      width: 100%;
+      height: 50px;
+      border: none;
+      border-radius: 999px;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      
+      cursor: pointer;
+      transition: filter .15s, transform .05s;
+    }
+    .btn:hover { filter: brightness(1.05); }
+    .btn:active { transform: translateY(1px); }
+
+    .muted-foot {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 20px;
+      font-size: 13.5px;
+    }
+
+    /* Rechter foto */
+    .hero {
+      position: relative;
+      height: 610px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: none; /* geen shadow */
+    }
+    .hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 45%, rgba(0,0,0,0) 65%);
+    }
+    .hero-txt {
+      position: absolute;
+      left: 28px;
+      right: 28px;
+      bottom: 22px;
+      color: #fff;
+      z-index: 1;
+    }
+    .hero-txt h2 {
+      font-size: 34px;
+      margin: 0 0 6px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+    .hero-txt p {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.55;
+      opacity: .95;
+    }
+
+    .muted-foot .link {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.muted-foot .link:hover {
+  text-decoration: underline;
+}
+
+
+
+    @media (max-width: 1000px) {
+      body { align-items: flex-start; }
+      .wrap {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .hero { height: 360px; }
+      .hero-txt h2 { font-size: 22px; }
+      .hero-txt p { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Linker gedeelte -->
+    <section>
+      <div class="header">
+        <a href="index.html">
+          <img src="img/Symtage.png" alt="Logo">
+        </a>
+      </div>
+
+      <h1>Inloggen op je account</h1>
+      <p class="subtitle">Welkom terug! Voer je gegevens in.</p>
+
+      <div class="field">
+        <label for="email">E-mailadres</label>
+        <div class="control">
+          <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M3 7.25A2.25 2.25 0 0 1 5.25 5h13.5A2.25 2.25 0 0 1 21 7.25v9.5A2.25 2.25 0 0 1 18.75 19H5.25A2.25 2.25 0 0 1 3 16.75v-9.5Z"/><path d="m4 7 8 6 8-6"/></svg>
+          <input type="email" id="email" placeholder="naam@voorbeeld.nl" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="password">Wachtwoord</label>
+        <div class="control">
+          <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2.2"/><path d="M8 10V8a4 4 0 1 1 8 0v2"/></svg>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <label><input type="checkbox" checked> Ingelogd blijven</label>
+        <a class="link" href="#">Wachtwoord vergeten?</a>
+      </div>
+
+      <button class="btn" type="submit">
+        Inloggen
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 6l6 6-6 6M19 12H5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <div class="muted-foot">
+        Nog geen account? <a class="link" href="registreren.html">Registreren</a>
+      </div>
+    </section>
+
+    <!-- Rechter foto -->
+    <aside class="hero">
+      <img src="img/teknologia.jpg" alt="Hero">
+      <div class="hero-txt">
+        <h2>Altijd bereikbaar<br>zijn voor je klanten.</h2>
+        <p>Ontvang, informeer en help klanten automatisch – zonder wachttijden.</p>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
